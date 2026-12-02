@@ -8,7 +8,6 @@ object DM: TDM
       'Password=myadmin'
       'Server=127.0.0.1'
       'DriverID=PG')
-    Connected = True
     Left = 272
     Top = 136
   end

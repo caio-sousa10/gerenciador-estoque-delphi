@@ -4,7 +4,8 @@ uses
   Vcl.Forms,
   uPrincipal in 'uPrincipal.pas' {FrmPrincipal},
   uProdutos in 'uProdutos.pas' {FrmProdutos},
-  uDM in 'uDM.pas' {DM: TDataModule};
+  uDM in 'uDM.pas' {DM: TDataModule},
+  uMovimentacoes in 'uMovimentacoes.pas' {FrmMovimentacoes};
 
 {$R *.res}
 
@@ -14,5 +15,6 @@ begin
   Application.CreateForm(TFrmPrincipal, FrmPrincipal);
   Application.CreateForm(TFrmProdutos, FrmProdutos);
   Application.CreateForm(TDM, DM);
+  Application.CreateForm(TFrmMovimentacoes, FrmMovimentacoes);
   Application.Run;
 end.

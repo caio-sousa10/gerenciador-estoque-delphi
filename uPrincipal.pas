@@ -4,8 +4,7 @@ interface
 
 uses
   Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
-  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ExtCtrls, Vcl.StdCtrls, Vcl.Buttons;
-
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ExtCtrls, Vcl.StdCtrls, Vcl.Buttons, uMovimentacoes, uProdutos; // informando ao Delphi que o Form Principal irá reconhecer os forms Produtos e Movimentacoes;
 type
   TFrmPrincipal = class(TForm) // criação de classe do formulário principal herdada da classe Tform
     PnlMenu: TPanel;
@@ -30,11 +29,10 @@ type
   end;
 
 var
-  FrmPrincipal: TFrmPrincipal;
+  FrmPrincipal: TFrmPrincipal;   // cria variáveis para receber/armazenar as referências dos forms
+  FrmMovimentacoes: TFrmMovimentacoes;
 
 implementation
-  uses
-    uProdutos; // informando ao Delphi que o Form Principal irá utilizar/reconhecer o Form Produtos
 
   procedure TFrmPrincipal.AtualizarMenu(Abotao: TSpeedButton);  // chamando procedure dentro da classe do form principal
   begin
@@ -54,14 +52,20 @@ implementation
 procedure TFrmPrincipal.SpdBtnMovimentacoesClick(Sender: TObject);
 begin
     AtualizarMenu(SpdBtnMovimentacoes);
+    Application.CreateForm(TFrmMovimentacoes, frmMovimentacoes); // cria instância form frmMovimentacoes da classe TFrmMovimentacoes
+    try
+      frmMovimentacoes.ShowModal; // garante a liberação da memoria zerando a referência/apontamento caso não abra o form
+    finally
+      FreeAndNil(frmMovimentacoes);
+    end;
 end;
 
 procedure TFrmPrincipal.SpdBtnProdutosClick(Sender: TObject);
 begin
      AtualizarMenu(SpdBtnProdutos);
-     Application.CreateForm(TFrmProdutos, frmProdutos); // cria form frmProdutos da classe TFrmProdutos
+     Application.CreateForm(TFrmProdutos, frmProdutos); // cria instância form frmProdutos da classe TFrmProdutos
      try
-       frmProdutos.ShowModal;  // tratamento de exceção para exibir o form. Caso contrário, libera da memoria e zera a referência/apontamento
+       frmProdutos.ShowModal;  // garante a liberação da memoria zerando a referência/apontamento caso não abra o form
      finally
        FreeAndNil(frmProdutos);
      end;
