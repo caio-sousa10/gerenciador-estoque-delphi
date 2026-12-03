@@ -165,7 +165,7 @@ procedure TFrmProdutos.SalvarProduto();
         DM.qryProdutos.ParamByName('descricao').AsString := EdtProduto.Text;
         DM.qryProdutos.ParamByName('codigo_barras').AsString := EdtCodigoBarras.Text;
         DM.qryProdutos.ParamByName('unidade').AsString := UpperCase(EdtUnidade.Text);// uppercase -- normaliza o texto para sempre ser maiúsculo
-        DM.qryProdutos.ParamByName('quantidade').AsFloat := StrToFloat(EdtEstoque.Text); // conversão necessária pois o parâmetro é double/float Edt é text str
+        DM.qryProdutos.ParamByName('quantidade').AsFloat := StrToFloat(EdtEstoque.Text,Formato); // conversão necessária pois o parâmetro é double/float Edt é text str
         DM.qryProdutos.ParamByName('preco_custo').AsFloat := StrToFloat(edtCusto.Text,Formato);
         DM.qryProdutos.ParamByName('preco_venda').AsFloat := StrToFloat(edtVenda.Text,Formato);
 
@@ -201,11 +201,16 @@ begin
     Exit;   // interrompe execução da procedure
   end;
 
-  // apaga o item selecionado na Grid
-  ApagarProdutoSelecionado;
+  if MessageDlg('Deseja realmente excluir esse produto?', mtConfirmation,[mbYes,mbNo],0) = mrYes then  // confirmacao do usuario
+  begin
+      // apaga o item selecionado na Grid
+      ApagarProdutoSelecionado;
 
-  // atualiza a Grid
-  ConsultarProdutos;
+      // atualiza a Grid
+      ConsultarProdutos;
+  end;
+
+
 end;
 
 procedure TFrmProdutos.btnConsultarProdClick(Sender: TObject);

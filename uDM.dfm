@@ -5,9 +5,10 @@ object DM: TDM
     Params.Strings = (
       'Database=gerenciador_estoque'
       'User_Name=postgres'
-      'Password=myadmin'
+      'Password=admin'
       'Server=127.0.0.1'
       'DriverID=PG')
+    Connected = True
     Left = 272
     Top = 136
   end
@@ -19,7 +20,7 @@ object DM: TDM
     Top = 136
   end
   object FDPhysPgDriverLink1: TFDPhysPgDriverLink
-    VendorLib = 'C:\Program Files\PostgreSQL\18\bin\libpq.dll'
+    VendorLib = 'C:\Program Files\PostgreSQL\18\bin\x86\libpq.dll'
     Left = 272
     Top = 40
   end
