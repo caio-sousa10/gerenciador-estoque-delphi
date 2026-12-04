@@ -31,6 +31,17 @@ O projeto também tem como propósito consolidar conhecimentos em desenvolviment
 - [ ] Consulta do histórico de movimentações
 - [ ] Relatórios
 
+## Demonstração do Sistema
+
+### Menu Principal
+![Menu Principal](Imagens/MenuPrincipal.png)
+
+### Cadastro de Produtos
+![Cadastro de Produtos](Imagens/CadastroProdutos.png)
+
+### Movimentações de Estoque
+![Movimentações](Imagens/Movimentacoes.png)
+
 ## Como executar o projeto
 
 ### 1. Pré-requisitos
