@@ -15,6 +15,8 @@ type
     qryProdutos: TFDQuery;
     FDPhysPgDriverLink1: TFDPhysPgDriverLink;
     DsProdutos: TDataSource;
+    qryMovimentacoes: TFDQuery;
+    DsMovimentacoes: TDataSource;
   private
     { Private declarations }
   public

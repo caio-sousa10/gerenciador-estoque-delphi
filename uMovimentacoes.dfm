@@ -53,6 +53,7 @@ object FrmMovimentacoes: TFrmMovimentacoes
     Font.Name = 'Segoe UI'
     Font.Style = []
     ParentFont = False
+    OnClick = SpdBtnLimparClick
   end
   object SpdBtnRegistrar: TSpeedButton
     Left = 260
@@ -66,6 +67,7 @@ object FrmMovimentacoes: TFrmMovimentacoes
     Font.Name = 'Segoe UI'
     Font.Style = []
     ParentFont = False
+    OnClick = SpdBtnRegistrarClick
   end
   object EdtQuant: TEdit
     Left = 260
@@ -87,12 +89,62 @@ object FrmMovimentacoes: TFrmMovimentacoes
       Top = 16
       Width = 571
       Height = 157
+      DataSource = DM.DsMovimentacoes
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ParentFont = False
       TabOrder = 0
       TitleFont.Charset = DEFAULT_CHARSET
       TitleFont.Color = clWindowText
-      TitleFont.Height = -12
+      TitleFont.Height = -13
       TitleFont.Name = 'Segoe UI'
-      TitleFont.Style = []
+      TitleFont.Style = [fsBold]
+      Columns = <
+        item
+          Expanded = False
+          FieldName = 'id_movimentacao'
+          Title.Caption = 'ID Movimenta'#231#227'o'
+          Width = 114
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'id_produto'
+          Title.Caption = 'ID Produto'
+          Width = 75
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'tipo_movimentacao'
+          Title.Caption = 'Tipo Movimenta'#231#227'o'
+          Width = 126
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'quantidade'
+          Title.Caption = 'Quantidade'
+          Width = 80
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'data_movimentacao'
+          Title.Caption = 'Data de Movimenta'#231#227'o'
+          Width = 151
+          Visible = True
+        end
+        item
+          Expanded = False
+          FieldName = 'observacao'
+          Title.Caption = 'Observa'#231#227'o'
+          Width = 132
+          Visible = True
+        end>
     end
   end
   object RgTipoMovimentacao: TRadioGroup

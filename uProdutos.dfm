@@ -149,8 +149,8 @@ object FrmProdutos: TFrmProdutos
   object btnConsultarProd: TButton
     Left = 543
     Top = 168
-    Width = 121
-    Height = 57
+    Width = 89
+    Height = 49
     Caption = 'Consultar'
     TabOrder = 10
     OnClick = btnConsultarProdClick
@@ -163,9 +163,9 @@ object FrmProdutos: TFrmProdutos
     TabOrder = 11
   end
   object DBGridProdutos: TDBGrid
-    Left = 672
+    Left = 656
     Top = 112
-    Width = 320
+    Width = 336
     Height = 144
     DataSource = DM.DsProdutos
     Font.Charset = DEFAULT_CHARSET
@@ -181,5 +181,62 @@ object FrmProdutos: TFrmProdutos
     TitleFont.Name = 'Segoe UI'
     TitleFont.Style = [fsBold]
     Visible = False
+    Columns = <
+      item
+        Expanded = False
+        FieldName = 'id_produto'
+        Title.Caption = 'ID Produto'
+        Width = 74
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'descricao'
+        Title.Caption = 'Descri'#231#227'o'
+        Width = 67
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'codigo_barras'
+        Title.Caption = 'C'#243'digo de Barras'
+        Width = 110
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'unidade'
+        Title.Caption = 'UN'
+        Width = 28
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'quantidade'
+        Title.Caption = 'Quantidade'
+        Width = 80
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'preco_custo'
+        Title.Caption = 'Pre'#231'o de Custo'
+        Width = 98
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'preco_venda'
+        Title.Caption = 'Pre'#231'o de Venda'
+        Width = 100
+        Visible = True
+      end
+      item
+        Expanded = False
+        FieldName = 'data_cadastro'
+        Title.Caption = 'Data de Cadastro'
+        Width = 119
+        Visible = True
+      end>
   end
 end

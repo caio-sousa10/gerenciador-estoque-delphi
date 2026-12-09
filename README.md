@@ -27,8 +27,8 @@ O projeto também tem como propósito consolidar conhecimentos em desenvolviment
 - [x] Exibição dos produtos em grade (TDBGrid)
 - [x] Edição de produtos
 - [x] Exclusão de produtos
-- [ ] Registro de movimentações de estoque (entrada e saída)
-- [ ] Consulta do histórico de movimentações
+- [x] Registro de movimentações de estoque (entrada e saída)
+- [x] Consulta do histórico de movimentações
 - [ ] Relatórios
 
 ## Demonstração do Sistema

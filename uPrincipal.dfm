@@ -103,10 +103,10 @@ object FrmPrincipal: TFrmPrincipal
       object LblVersao: TLabel
         Left = 22
         Top = 9
-        Width = 88
+        Width = 82
         Height = 13
         Alignment = taCenter
-        Caption = 'Vers'#227'o 26.11.13.2'
+        Caption = 'Vers'#227'o 26.12.8.0'
         Color = clMidnightblue
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
