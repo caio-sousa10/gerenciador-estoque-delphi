@@ -139,7 +139,6 @@ begin
     DM.qryProdutos.Open;  // retorna para o Delphi o resultado da query
 
     showmessage('Total de produtos: ' + DM.qRyProdutos.RecordCount.ToString); // Converte a contagem de linhas retornadas em string pra concatenar
-    DBGridProdutos.Show; // apresentando grid ao consultar
 end;
 
 procedure TFrmProdutos.SalvarProduto();

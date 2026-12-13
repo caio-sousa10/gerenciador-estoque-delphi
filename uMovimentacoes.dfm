@@ -46,6 +46,7 @@ object FrmMovimentacoes: TFrmMovimentacoes
     Top = 144
     Width = 109
     Height = 25
+    Cursor = crHandPoint
     Caption = 'LIMPAR'
     Font.Charset = DEFAULT_CHARSET
     Font.Color = clGray
@@ -60,6 +61,7 @@ object FrmMovimentacoes: TFrmMovimentacoes
     Top = 191
     Width = 109
     Height = 34
+    Cursor = crHandPoint
     Caption = 'REGISTRAR'
     Font.Charset = DEFAULT_CHARSET
     Font.Color = clGreen

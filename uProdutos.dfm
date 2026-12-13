@@ -111,46 +111,51 @@ object FrmProdutos: TFrmProdutos
     TabOrder = 5
   end
   object BtnSalvar: TButton
-    Left = 656
-    Top = 53
+    Left = 115
+    Top = 8
     Width = 89
     Height = 41
+    Cursor = crHandPoint
     Caption = 'Salvar'
     TabOrder = 6
     OnClick = BtnSalvarClick
   end
   object BtnEditar: TButton
-    Left = 776
-    Top = 53
+    Left = 232
+    Top = 8
     Width = 89
     Height = 41
+    Cursor = crHandPoint
     Caption = 'Editar'
     TabOrder = 7
     OnClick = BtnEditarClick
   end
   object BtnApagar: TButton
-    Left = 896
-    Top = 53
+    Left = 349
+    Top = 8
     Width = 89
     Height = 41
+    Cursor = crHandPoint
     Caption = 'Apagar'
     TabOrder = 8
     OnClick = BtnApagarClick
   end
   object BtnLimpar: TButton
-    Left = 543
-    Top = 53
+    Left = 6
+    Top = 8
     Width = 89
     Height = 41
+    Cursor = crHandPoint
     Caption = 'Limpar'
     TabOrder = 9
     OnClick = BtnLimparClick
   end
   object btnConsultarProd: TButton
-    Left = 543
-    Top = 168
+    Left = 463
+    Top = 6
     Width = 89
-    Height = 49
+    Height = 43
+    Cursor = crHandPoint
     Caption = 'Consultar'
     TabOrder = 10
     OnClick = btnConsultarProdClick
@@ -163,10 +168,10 @@ object FrmProdutos: TFrmProdutos
     TabOrder = 11
   end
   object DBGridProdutos: TDBGrid
-    Left = 656
-    Top = 112
-    Width = 336
-    Height = 144
+    Left = 558
+    Top = 6
+    Width = 434
+    Height = 250
     DataSource = DM.DsProdutos
     Font.Charset = DEFAULT_CHARSET
     Font.Color = clWindowText
@@ -180,7 +185,6 @@ object FrmProdutos: TFrmProdutos
     TitleFont.Height = -13
     TitleFont.Name = 'Segoe UI'
     TitleFont.Style = [fsBold]
-    Visible = False
     Columns = <
       item
         Expanded = False

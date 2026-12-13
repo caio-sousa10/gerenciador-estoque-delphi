@@ -4,7 +4,7 @@ interface
 
 uses
   Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
-  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ExtCtrls, Vcl.StdCtrls, Vcl.Buttons, uMovimentacoes, uProdutos; // informando ao Delphi que o Form Principal irá reconhecer os forms Produtos e Movimentacoes;
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ExtCtrls, Vcl.StdCtrls, Vcl.Buttons, uMovimentacoes, uProdutos, uRelatorios; // informando ao Delphi que o Form Principal irá reconhecer os forms Produtos e Movimentacoes;
 type
   TFrmPrincipal = class(TForm) // criação de classe do formulário principal herdada da classe Tform
     PnlMenu: TPanel;
@@ -74,6 +74,12 @@ end;
 procedure TFrmPrincipal.SpdBtnRelatoriosClick(Sender: TObject);
 begin
     AtualizarMenu(SpdBtnRelatorios);
+    Application.CreateForm(TFrmRelatorios, frmRelatorios);
+    try
+      frmRelatorios.ShowModal;
+    finally
+      FreeAndNil(frmRelatorios);
+    end;
 end;
 
 end.

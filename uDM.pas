@@ -17,6 +17,10 @@ type
     DsProdutos: TDataSource;
     qryMovimentacoes: TFDQuery;
     DsMovimentacoes: TDataSource;
+    qryRelatorioProdutos: TFDQuery;
+    DsRelatorioProduto: TDataSource;
+    qryRelatorioMovimentacoes: TFDQuery;
+    DsRelatorioMovimentacoes: TDataSource;
   private
     { Private declarations }
   public

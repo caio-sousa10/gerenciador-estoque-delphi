@@ -4,9 +4,9 @@ Sistema desktop de gerenciamento de estoque desenvolvido em Delphi, utilizando O
 
 ## Sobre o projeto
 
-O objetivo deste projeto é desenvolver uma aplicação desktop de 32 bits para gerenciamento de produtos e movimentações de estoque, aplicando conceitos de programação orientada a objetos, banco de dados relacional e desenvolvimento com Delphi.
+O objetivo deste projeto é desenvolver uma aplicação desktop de 32 bits para o gerenciamento de produtos e movimentações de estoque, aplicando conceitos de programação orientada a objetos, banco de dados relacional e desenvolvimento com Delphi.
 
-O projeto também tem como propósito consolidar conhecimentos em desenvolvimento Delphi e servir como portfólio profissional.
+O projeto também tem como propósito consolidar conhecimentos na linguagem e servir como portfólio profissional.
 
 ## Tecnologias utilizadas
 
@@ -15,32 +15,71 @@ O projeto também tem como propósito consolidar conhecimentos em desenvolviment
 - PostgreSQL
 - FireDAC
 - VCL (Visual Component Library)
+- FastReport (demo/trial)
 - Git e GitHub
 
 ## Funcionalidades
 
+**Estrutura**
+
 - [x] Estrutura inicial da aplicação
 - [x] Navegação entre telas
-- [x] Cadastro de produtos
-- [x] Consultas SQL utilizando TFDQuery
 - [x] Limpeza dos campos dos formulários
-- [x] Exibição dos produtos em grade (TDBGrid)
+
+**Produtos**
+
+- [x] Cadastro de produtos
 - [x] Edição de produtos
 - [x] Exclusão de produtos
+- [x] Exibição dos produtos em grade (TDBGrid)
+
+**Movimentações**
+
 - [x] Registro de movimentações de estoque (entrada e saída)
 - [x] Consulta do histórico de movimentações
-- [ ] Relatórios
+
+**Relatórios**
+
+- [x] Relatório de estoque de produtos com FastReport
+- [x] Relatório de movimentações de estoque com FastReport
+
+**Geral**
+
+- [x] Consultas SQL utilizando TFDQuery
+
+## Próximos passos
+
+- [ ] Melhorias nos relatórios
+- [ ] Filtro de relatórios por período
+- [ ] Exportação de relatórios para PDF
 
 ## Demonstração do Sistema
 
 ### Menu Principal
+
 ![Menu Principal](Imagens/MenuPrincipal.png)
 
 ### Cadastro de Produtos
+
 ![Cadastro de Produtos](Imagens/CadastroProdutos.png)
 
 ### Movimentações de Estoque
-![Movimentações](Imagens/Movimentacoes.png)
+
+![Movimentações de Estoque](Imagens/Movimentacoes.png)
+
+### Relatórios
+
+**Central de Relatórios**
+
+![Central de Relatórios](Imagens/FeatRelatorios.png)
+
+**Relatório de Estoque**
+
+![Relatório de Estoque](Imagens/RelatorioFRProdutoEstoque.png)
+
+**Relatório de Movimentações**
+
+![Relatório de Movimentações](Imagens/RelatorioFRMovEstoque.png)
 
 ## Como executar o projeto
 
@@ -48,7 +87,7 @@ O projeto também tem como propósito consolidar conhecimentos em desenvolviment
 
 - Delphi 13 Community Edition
 - PostgreSQL
-- Biblioteca cliente do PostgreSQL (`libpq.dll`) compatível com a arquitetura Win32 (x86).
+- Biblioteca cliente do PostgreSQL (`libpq.dll`) compatível com a arquitetura Win32 (x86)
 
 ### 2. Configuração do banco de dados
 
@@ -58,7 +97,7 @@ Após instalar o PostgreSQL, siga os passos:
 2. Conecte-se ao servidor PostgreSQL.
 3. Abra o arquivo `database/criar_banco.sql` e execute o script para criar o banco de dados `gerenciador_estoque`.
 4. Conecte-se ao banco de dados `gerenciador_estoque`.
-5. Abra o arquivo `database/estrutura.sql` e execute o script para criar a estrutura das tabelas.
+5. Abra o arquivo `database/estrutura.sql` e execute o script para criar as tabelas do sistema.
 
 ### 3. Configuração da conexão
 
@@ -75,6 +114,8 @@ Informe os dados de conexão do seu ambiente:
 ### 4. Executando a aplicação
 
 Após configurar o banco de dados e a conexão, abra o projeto no Delphi e execute a aplicação.
+
+> **Observação:** como o projeto utiliza a versão demo/trial do FastReport, ao gerar um relatório pode aparecer o aviso "Unregistered version of FastScript". Ele é apenas informativo: basta clicar em OK para continuar.
 
 ## Autor
 

@@ -103,10 +103,10 @@ object FrmPrincipal: TFrmPrincipal
       object LblVersao: TLabel
         Left = 22
         Top = 9
-        Width = 82
+        Width = 88
         Height = 13
         Alignment = taCenter
-        Caption = 'Vers'#227'o 26.12.8.0'
+        Caption = 'Vers'#227'o 26.12.12.0'
         Color = clMidnightblue
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
@@ -131,16 +131,16 @@ object FrmPrincipal: TFrmPrincipal
     object LblGerenciamentoEstoque: TLabel
       Left = 322
       Top = 121
-      Width = 158
+      Width = 164
       Height = 17
       Alignment = taCenter
       Caption = 'Gerenciamento de Estoque'
       Color = clMidnightblue
-      Font.Charset = DEFAULT_CHARSET
+      Font.Charset = ANSI_CHARSET
       Font.Color = clBlack
       Font.Height = -13
-      Font.Name = 'Segoe UI'
-      Font.Style = []
+      Font.Name = 'Segoe UI Semibold'
+      Font.Style = [fsBold]
       ParentColor = False
       ParentFont = False
     end
