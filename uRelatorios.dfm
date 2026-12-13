@@ -1316,34 +1316,6 @@ object FrmRelatorios: TFrmRelatorios
     DataSetOptions = []
     Left = 400
     Top = 136
-    FieldDefs = <
-      item
-        FieldName = 'id_produto'
-      end
-      item
-        FieldName = 'codigo_barras'
-        FieldType = fftString
-        Size = 150
-      end
-      item
-        FieldName = 'descricao'
-        FieldType = fftString
-        Size = 150
-      end
-      item
-        FieldName = 'unidade'
-        FieldType = fftString
-        Size = 150
-      end
-      item
-        FieldName = 'quantidade'
-      end
-      item
-        FieldName = 'preco_custo'
-      end
-      item
-        FieldName = 'preco_venda'
-      end>
   end
   object frxReportMovimentacoes: TfrxReport
     Version = '2027.1.0'
@@ -1354,7 +1326,7 @@ object FrmRelatorios: TFrmRelatorios
     PrintOptions.Printer = 'Default'
     PrintOptions.PrintOnSheet = 0
     ReportOptions.CreateDate = 46368.759430671300000000
-    ReportOptions.LastChange = 46368.841538217600000000
+    ReportOptions.LastChange = 46368.887259097220000000
     ScriptLanguage = 'PascalScript'
     ScriptText.Strings = (
       'begin'
@@ -1421,7 +1393,7 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Bottom = 0
         FillGap.Right = 0
         Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
-        Height = 45.354360000000000000
+        Height = 49.133890000000000000
         Top = 117.165430000000000000
         Width = 718.110700000000000000
         object Memo2: TfrxMemoView
@@ -1486,7 +1458,7 @@ object FrmRelatorios: TFrmRelatorios
           Left = 336.378170000000000000
           Top = 3.779530000000000000
           Width = 94.488250000000000000
-          Height = 34.015770000000000000
+          Height = 37.795300000000000000
           ContentScaleOptions.Constraints.MaxIterationValue = 0
           ContentScaleOptions.Constraints.MinIterationValue = 0
           Font.Charset = DEFAULT_CHARSET
@@ -1505,7 +1477,7 @@ object FrmRelatorios: TFrmRelatorios
           Left = 438.425480000000000000
           Top = 3.779530000000000000
           Width = 94.488250000000000000
-          Height = 30.236240000000000000
+          Height = 41.574830000000000000
           ContentScaleOptions.Constraints.MaxIterationValue = 0
           ContentScaleOptions.Constraints.MinIterationValue = 0
           Font.Charset = DEFAULT_CHARSET
@@ -1516,7 +1488,7 @@ object FrmRelatorios: TFrmRelatorios
           Frame.Typ = []
           HAlign = haCenter
           Memo.UTF8W = (
-            'ESTOQUE ATUAL')
+            'ESTOQUE HOJE')
           ParentFont = False
         end
         object Memo7: TfrxMemoView
@@ -1524,7 +1496,7 @@ object FrmRelatorios: TFrmRelatorios
           Left = 536.693260000000000000
           Top = 3.779530000000000000
           Width = 75.590600000000000000
-          Height = 18.897650000000000000
+          Height = 41.574830000000000000
           ContentScaleOptions.Constraints.MaxIterationValue = 0
           ContentScaleOptions.Constraints.MinIterationValue = 0
           Font.Charset = DEFAULT_CHARSET
@@ -1535,7 +1507,8 @@ object FrmRelatorios: TFrmRelatorios
           Frame.Typ = []
           HAlign = haCenter
           Memo.UTF8W = (
-            'DATA')
+            'DATA'
+            '(mais recente)')
           ParentFont = False
         end
         object Memo8: TfrxMemoView
@@ -1572,7 +1545,7 @@ object FrmRelatorios: TFrmRelatorios
         Font.Style = [fsBold]
         Height = 105.826840000000000000
         ParentFont = False
-        Top = 222.992270000000000000
+        Top = 226.771800000000000000
         Width = 718.110700000000000000
         DataSet = frxDBMovimentacoes
         DataSetName = 'frxDBMovimentacoes'
