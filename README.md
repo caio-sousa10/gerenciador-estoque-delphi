@@ -49,7 +49,7 @@ O projeto também tem como propósito consolidar conhecimentos na linguagem e se
 
 ## Próximos passos
 
-- [ ] Melhorias nos relatórios
+- [x] Melhorias nos relatórios
 - [ ] Filtro de relatórios por período
 - [ ] Exportação de relatórios para PDF
 

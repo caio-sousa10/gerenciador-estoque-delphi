@@ -119,7 +119,12 @@ begin
 
         if DM.qryProdutos.RowsAffected = 0 then  // verificando se teve alteração no banco // caso o comando tenha evitado a gravação, estoque estava indisp
         begin
-          ShowMessage('Tentativa de saída registrada, porém não permitida. Estoque indisponível');
+          ShowMessage('Tentativa de saída registrada, porém não permitida. Estoque indisponível. Quantidade atual mantida.');
+          observacao:='Movimentação Barrada. Estoque Indisponível. Quantidade atual mantida.';
+          DM.qryProdutos.SQL.Text := 'update movimentacoes '  + 'set observacao = :observacao '  +'where id_produto = :id_produto';   // alterando observação para relatório e controle
+          DM.qryProdutos.ParamByName('observacao').AsString:= observacao;
+          DM.qryProdutos.ParamByName('id_produto').AsInteger:= id_prod;
+          DM.qryProdutos.ExecSQL;
         end
         else
         begin

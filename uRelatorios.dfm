@@ -972,7 +972,7 @@ object FrmRelatorios: TFrmRelatorios
     PrintOptions.Printer = 'Default'
     PrintOptions.PrintOnSheet = 0
     ReportOptions.CreateDate = 46368.483163969900000000
-    ReportOptions.LastChange = 46368.847482604160000000
+    ReportOptions.LastChange = 46375.812522488430000000
     ScriptLanguage = 'PascalScript'
     ScriptText.Strings = (
       'begin'
@@ -1008,7 +1008,7 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Left = 0
         FillGap.Bottom = 0
         FillGap.Right = 0
-        Frame.Typ = [ftBottom]
+        Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
         Height = 83.149660000000000000
         Top = 18.897650000000000000
         Width = 718.110700000000000000
@@ -1031,6 +1031,24 @@ object FrmRelatorios: TFrmRelatorios
             'RELAT'#211'RIO DE ESTOQUE DE PRODUTOS')
           ParentFont = False
         end
+        object Memo16: TfrxMemoView
+          AllowVectorExport = True
+          Left = 559.370440000000000000
+          Top = -22.677180000000000000
+          Width = 181.417440000000000000
+          Height = 15.118120000000000000
+          ContentScaleOptions.Constraints.MaxIterationValue = 0
+          ContentScaleOptions.Constraints.MinIterationValue = 0
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsUnderline]
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Gerado em: [Date] '#225's [Time]')
+          ParentFont = False
+        end
       end
       object PageHeader1: TfrxPageHeader
         FillType = ftBrush
@@ -1038,7 +1056,7 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Left = 0
         FillGap.Bottom = 0
         FillGap.Right = 0
-        Frame.Typ = []
+        Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
         Height = 30.236240000000000000
         Top = 124.724490000000000000
         Width = 718.110700000000000000
@@ -1134,7 +1152,7 @@ object FrmRelatorios: TFrmRelatorios
         end
         object Memo14: TfrxMemoView
           AllowVectorExport = True
-          Left = 597.165740000000000000
+          Left = 593.386210000000000000
           Top = 3.779530000000000000
           Width = 124.724490000000000000
           Height = 18.897650000000000000
@@ -1157,8 +1175,8 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Left = 0
         FillGap.Bottom = 0
         FillGap.Right = 0
-        Frame.Typ = [ftTop, ftBottom]
-        Height = 68.031540000000000000
+        Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
+        Height = 60.472480000000000000
         Top = 215.433210000000000000
         Width = 718.110700000000000000
         DataSet = frxDBProdutos
@@ -1306,6 +1324,34 @@ object FrmRelatorios: TFrmRelatorios
           ParentFont = False
         end
       end
+      object Footer1: TfrxFooter
+        FillType = ftBrush
+        FillGap.Top = 0
+        FillGap.Left = 0
+        FillGap.Bottom = 0
+        FillGap.Right = 0
+        Frame.Typ = []
+        Height = 26.456710000000000000
+        Top = 298.582870000000000000
+        Width = 718.110700000000000000
+        object Memo15: TfrxMemoView
+          AllowVectorExport = True
+          Left = 627.401980000000000000
+          Width = 90.708720000000000000
+          Height = 22.677180000000000000
+          ContentScaleOptions.Constraints.MaxIterationValue = 0
+          ContentScaleOptions.Constraints.MinIterationValue = 0
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsUnderline]
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'P'#225'gina [Page]')
+          ParentFont = False
+        end
+      end
     end
   end
   object frxDBProdutos: TfrxDBDataset
@@ -1316,6 +1362,34 @@ object FrmRelatorios: TFrmRelatorios
     DataSetOptions = []
     Left = 400
     Top = 136
+    FieldDefs = <
+      item
+        FieldName = 'id_produto'
+      end
+      item
+        FieldName = 'codigo_barras'
+        FieldType = fftString
+        Size = 150
+      end
+      item
+        FieldName = 'descricao'
+        FieldType = fftString
+        Size = 150
+      end
+      item
+        FieldName = 'unidade'
+        FieldType = fftString
+        Size = 150
+      end
+      item
+        FieldName = 'quantidade'
+      end
+      item
+        FieldName = 'preco_custo'
+      end
+      item
+        FieldName = 'preco_venda'
+      end>
   end
   object frxReportMovimentacoes: TfrxReport
     Version = '2027.1.0'
@@ -1326,7 +1400,7 @@ object FrmRelatorios: TFrmRelatorios
     PrintOptions.Printer = 'Default'
     PrintOptions.PrintOnSheet = 0
     ReportOptions.CreateDate = 46368.759430671300000000
-    ReportOptions.LastChange = 46368.887259097220000000
+    ReportOptions.LastChange = 46375.812309849530000000
     ScriptLanguage = 'PascalScript'
     ScriptText.Strings = (
       'begin'
@@ -1353,7 +1427,7 @@ object FrmRelatorios: TFrmRelatorios
       RightMargin = 10.000000000000000000
       TopMargin = 10.000000000000000000
       BottomMargin = 10.000000000000000000
-      Frame.Typ = [ftTop]
+      Frame.Typ = []
       MirrorMode = []
       object ReportTitle1: TfrxReportTitle
         FillType = ftBrush
@@ -1361,7 +1435,7 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Left = 0
         FillGap.Bottom = 0
         FillGap.Right = 0
-        Frame.Typ = [ftTop, ftBottom]
+        Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
         Height = 75.590600000000000000
         Top = 18.897650000000000000
         Width = 718.110700000000000000
@@ -1385,6 +1459,24 @@ object FrmRelatorios: TFrmRelatorios
           ParentFont = False
           VAlign = vaCenter
         end
+        object Memo10: TfrxMemoView
+          AllowVectorExport = True
+          Left = 570.709030000000000000
+          Top = -22.677180000000000000
+          Width = 181.417440000000000000
+          Height = 22.677180000000000000
+          ContentScaleOptions.Constraints.MaxIterationValue = 0
+          ContentScaleOptions.Constraints.MinIterationValue = 0
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsUnderline]
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'Gerado em [Date] '#225's [Time]')
+          ParentFont = False
+        end
       end
       object PageHeader1: TfrxPageHeader
         FillType = ftBrush
@@ -1393,7 +1485,7 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Bottom = 0
         FillGap.Right = 0
         Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
-        Height = 49.133890000000000000
+        Height = 52.913420000000000000
         Top = 117.165430000000000000
         Width = 718.110700000000000000
         object Memo2: TfrxMemoView
@@ -1537,15 +1629,15 @@ object FrmRelatorios: TFrmRelatorios
         FillGap.Left = 0
         FillGap.Bottom = 0
         FillGap.Right = 0
-        Frame.Typ = [ftBottom]
+        Frame.Typ = [ftLeft, ftRight, ftTop, ftBottom]
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clBlack
         Font.Height = -13
         Font.Name = 'Arial'
         Font.Style = [fsBold]
-        Height = 105.826840000000000000
+        Height = 83.149660000000000000
         ParentFont = False
-        Top = 226.771800000000000000
+        Top = 230.551330000000000000
         Width = 718.110700000000000000
         DataSet = frxDBMovimentacoes
         DataSetName = 'frxDBMovimentacoes'
@@ -1648,7 +1740,7 @@ object FrmRelatorios: TFrmRelatorios
           Left = 438.425480000000000000
           Top = 22.677180000000000000
           Width = 79.370130000000000000
-          Height = 64.252010000000000000
+          Height = 45.354360000000000000
           ContentScaleOptions.Constraints.MaxIterationValue = 0
           ContentScaleOptions.Constraints.MinIterationValue = 0
           DataField = 'estoque_atual'
@@ -1656,7 +1748,7 @@ object FrmRelatorios: TFrmRelatorios
           DataSetName = 'frxDBMovimentacoes'
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clBlack
-          Font.Height = -13
+          Font.Height = -11
           Font.Name = 'Arial'
           Font.Style = []
           Frame.Typ = []
@@ -1671,7 +1763,7 @@ object FrmRelatorios: TFrmRelatorios
           Left = 532.913730000000000000
           Top = 22.677180000000000000
           Width = 79.370130000000000000
-          Height = 64.252010000000000000
+          Height = 45.354360000000000000
           ContentScaleOptions.Constraints.MaxIterationValue = 0
           ContentScaleOptions.Constraints.MinIterationValue = 0
           DataField = 'data_movimentacao'
@@ -1679,7 +1771,7 @@ object FrmRelatorios: TFrmRelatorios
           DataSetName = 'frxDBMovimentacoes'
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clBlack
-          Font.Height = -13
+          Font.Height = -11
           Font.Name = 'Arial'
           Font.Style = []
           Frame.Typ = []
@@ -1694,7 +1786,7 @@ object FrmRelatorios: TFrmRelatorios
           Left = 619.842920000000000000
           Top = 22.677180000000000000
           Width = 86.929190000000000000
-          Height = 64.252010000000000000
+          Height = 52.913420000000000000
           ContentScaleOptions.Constraints.MaxIterationValue = 0
           ContentScaleOptions.Constraints.MinIterationValue = 0
           DataField = 'observacao'
@@ -1702,13 +1794,42 @@ object FrmRelatorios: TFrmRelatorios
           DataSetName = 'frxDBMovimentacoes'
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clBlack
-          Font.Height = -13
+          Font.Height = -11
           Font.Name = 'Arial'
           Font.Style = []
           Frame.Typ = []
           HAlign = haCenter
           Memo.UTF8W = (
             '[frxDBMovimentacoes."observacao"]')
+          ParentFont = False
+        end
+      end
+      object Footer1: TfrxFooter
+        FillType = ftBrush
+        FillGap.Top = 0
+        FillGap.Left = 0
+        FillGap.Bottom = 0
+        FillGap.Right = 0
+        Frame.Typ = []
+        Height = 30.236240000000000000
+        Top = 336.378170000000000000
+        Width = 718.110700000000000000
+        object Memo9: TfrxMemoView
+          AllowVectorExport = True
+          Left = 634.961040000000000000
+          Top = 3.779530000000000000
+          Width = 79.370130000000000000
+          Height = 22.677180000000000000
+          ContentScaleOptions.Constraints.MaxIterationValue = 0
+          ContentScaleOptions.Constraints.MinIterationValue = 0
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsUnderline]
+          Frame.Typ = []
+          Memo.UTF8W = (
+            'P'#225'gina [Page]')
           ParentFont = False
         end
       end
